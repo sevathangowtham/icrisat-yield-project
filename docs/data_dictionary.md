@@ -1,4 +1,4 @@
-# Data dictionary — ICRISAT district-level data (560 districts, 1990–2015)
+# Data dictionary ICRISAT district-level data (560 districts, 1990–2015)
 
 Source: Mendeley Data, DOI 10.17632/ywp3y5j9vv.1 (Mohapatra, Univers
 ity of Auckland), licence CC BY 4.0.
