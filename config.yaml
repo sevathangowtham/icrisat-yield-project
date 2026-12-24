@@ -1,0 +1,10 @@
+# Settings for the ICRISAT rice yield project
+raw_data_path: "data/raw/icrisat_district_1990_2015.xls"
+district_column: "Dist Code"
+year_column: "Year"
+target_column: "RICE YIELD (Kg per ha)"
+area_column: "RICE AREA (1000 ha)"
+
+# Rows with rice area at or below this value (in 1000 ha) are dropped.
+# 0 keeps every row where rice is grown. We choose the real value later.
+min_rice_area: 0
