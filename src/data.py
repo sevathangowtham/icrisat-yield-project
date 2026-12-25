@@ -12,4 +12,5 @@ def load_raw(config_path="config.yaml"):
     df = pd.read_excel(config["raw_data_path"])
     return df
 
+
 print(load_config())
