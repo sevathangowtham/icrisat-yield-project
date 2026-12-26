@@ -13,4 +13,8 @@ def load_raw(config_path="config.yaml"):
     return df
 
 
-print(load_config())
+def build_rice_table(df, config):
+    area = df[config["area_column"]]
+    target = df[config["target_column"]]
+    keep = (area > config["min_rice_area"]) & (target > 0)
+    return df[keep].copy()
