@@ -18,3 +18,14 @@ def build_rice_table(df, config):
     target = df[config["target_column"]]
     keep = (area > config["min_rice_area"]) & (target > 0)
     return df[keep].copy()
+
+def split_by_year(df, config):
+    year = df[config["year_column"]]
+
+    train = df[year <= config["train_end_year"]].copy()
+
+    val = df[(year > config["train_end_year"]) & (year <= config["val_end_year"])].copy()
+
+    test = df[year > config["val_end_year"]].copy()
+
+    return train, val, test

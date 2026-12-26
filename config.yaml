@@ -8,3 +8,6 @@ area_column: "RICE AREA (1000 ha)"
 # Rows with rice area at or below this value (in 1000 ha) are dropped.
 # 0 keeps every row where rice is grown. We choose the real value later.
 min_rice_area: 0
+
+train_end_year: 2009
+val_end_year: 2012
