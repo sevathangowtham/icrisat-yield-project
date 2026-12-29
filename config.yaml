@@ -11,3 +11,6 @@ min_rice_area: 0
 
 train_end_year: 2009
 val_end_year: 2012
+
+fold_ends: [2000, 2003, 2006, 2009]
+fold_length: 3
